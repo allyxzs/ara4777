@@ -1,0 +1,10 @@
+name: ara4777
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Dance Theatre Chronicler — dance theatre chronicler with timeline, milestones, notes and retrospective (ARA 4777, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4777:
+    main: src/main.cr
